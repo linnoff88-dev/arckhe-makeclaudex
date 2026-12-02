@@ -28,7 +28,7 @@ Todas as trilhas concluídas. Curso completo com 21 arquivos HTML.
 ## Arquivos de saída (Trail 2)
 
 ```
-makeclaudex/curso/trilha2/
+arckhe-makeclaudex/curso/trilha2/
 ├── index.html          — índice da trilha (cards, modal+iframe, "Ver Completo")
 ├── modulo-2-1.html     — O Blueprint (7 tópicos, ~50 min)
 ├── modulo-2-2.html     — O Cérebro do Loop (7 tópicos, ~60 min)

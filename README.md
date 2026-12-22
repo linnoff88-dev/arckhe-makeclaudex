@@ -1,25 +1,25 @@
-[![arckhe-makeclaudex — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-makeclaudex/)
-
 # arckhe-makeclaudex — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-makeclaudex](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-makeclaudex/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-makeclaudex/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-makeclaudex/](https://linnoff88-dev.github.io/arckhe-makeclaudex/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `.memory/` | Conteúdo publicado |
-| `build_prompts/` | Conteúdo publicado |
-| `curso/` | Conteúdo publicado |
-| `docs/` | Conteúdo publicado |
+- `CLAUDE.md`
+- `build_prompts`
+- `curso`
+- `docs`
+- `index.html`
 
-## Navegação
+## Na mesma família (N14)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-makeclaudex/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-makeclaudex)
+Outros projetos do núcleo **N14** — Claude Code / Codex (ferramentas e cursos):
+
+- [claude-code-2-na-pratica](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/guia/)
+- [claude-gestor-agentes](https://linnoff88-dev.github.io/arckhe-claude-gestor-agentes/guia/)
+- [medidor-de-limite](https://linnoff88-dev.github.io/arckhe-medidor-de-limite/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-makeclaudex](https://github.com/linnoff88-dev/arckhe-makeclaudex)
+ARCKHÉ AI · [arckhe-makeclaudex](https://github.com/linnoff88-dev/arckhe-makeclaudex)
